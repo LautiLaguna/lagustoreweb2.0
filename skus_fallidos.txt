@@ -1,0 +1,2 @@
+121697 | https://static.nb.com.ar/i/nb_PROCESADOR-AMD-(AM4)-RYZEN-7-5700_export_45cdcfb25703b6c698a94d50b5368490.jpg | 400 Client Error: Bad Request for url: https://static.nb.com.ar/i/nb_PROCESADOR-AMD-(AM4)-RYZEN-7-5700_export_45cdcfb25703b6c698a94d50b5368490.jpg
+116297 | https://static.nb.com.ar/i/nb_MONITOR-27-GAMER-ZOWIE-XL2746K-LED-TN-FHD-240hz-c/escudo-Tecnología-DyAc?-Black-eQualizer_export_179c82da572650c77c1ff6d58f9ffcf8.jpeg | cannot identify image file <_io.BytesIO object at 0x000001851B2D8130>
